@@ -15,8 +15,7 @@
 > **A production-grade, full-stack LinkedIn-inspired professional networking platform** — built with the MERN Stack, featuring real-time messaging, job boards, connection graphs, and JWT-secured authentication.
 
 <br/>
-
-[🌐 Live Demo](#) • [📖 Docs](#api-endpoints) • [🐛 Report Bug](https://github.com/Binay0018/linkedin-clone/issues) • [✨ Request Feature](https://github.com/Binay0018/linkedin-clone/issues)
+• [📖 Docs](#api-endpoints) • [🐛 Report Bug](https://github.com/Binay0018/linkedin-clone/issues) • [✨ Request Feature](https://github.com/Binay0018/linkedin-clone/issues)
 
 </div>
 
